@@ -1,0 +1,5 @@
+{
+  "name": "가게 장부 대시보드",
+  "description": "소상공인을 위한 일일 매출 및 지출 기록과 월간 수익 분석 대시보드입니다.",
+  "requestFramePermissions": []
+}

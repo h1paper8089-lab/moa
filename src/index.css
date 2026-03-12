@@ -1,0 +1,59 @@
+@import url('https://fonts.googleapis.com/css2?family=Pretendard:wght@400;600;800&family=JetBrains+Mono:wght@700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Pretendard", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  body {
+    background-color: #F0F0F0;
+    color: #1A1A1A;
+    font-family: var(--font-sans);
+  }
+}
+
+/* Brutalist Utility Classes */
+.brutal-border {
+  border: 4px solid black;
+  box-shadow: 4px 4px 0px 0px rgba(0,0,0,1);
+}
+
+.brutal-btn {
+  border: 4px solid black;
+  box-shadow: 4px 4px 0px 0px rgba(0,0,0,1);
+  background-color: white;
+  padding: 0.75rem 1.5rem;
+  font-weight: 700;
+  transition: all 0.2s ease;
+}
+
+.brutal-btn:hover {
+  transform: translate(2px, 2px);
+  box-shadow: 0px 0px 0px 0px rgba(0,0,0,1);
+}
+
+.brutal-btn:active {
+  transform: translate(4px, 4px);
+}
+
+.brutal-card {
+  border: 4px solid black;
+  box-shadow: 4px 4px 0px 0px rgba(0,0,0,1);
+  background-color: white;
+  padding: 1.5rem;
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 8px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #000;
+  border: 2px solid #F0F0F0;
+}
